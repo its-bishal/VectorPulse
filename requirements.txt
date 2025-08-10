@@ -1,0 +1,8 @@
+pdfplumber
+easyocr
+Pillow
+sentence-transformers
+qdrant-client
+fastapi
+uvicorn
+pydantic
